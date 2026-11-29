@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sistema de Auditoría Estadística, Tape Reading y Generador Técnico SEO para Lotto Activo y La Granjita. Solo para mayores de 18 años." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:title" content="El Ojo de Horus — Centro de Mando SEO y Auditoría" />
+  <meta property="og:description" content="Generador automático de las 3 secciones clave en imagen PNG (512x582, 540x880, 672x680) y código HTML listo para Blogger." />
+  <meta property="og:type" content="website" />
+  <title>El Ojo de Horus — Generador Técnico SEO &amp; Auditoría Estadística</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0f17;
+      color: #e6edf3;
+    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #111827; }
+    ::-webkit-scrollbar-thumb { background: #374151; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+
+    .pyramid-digit {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 13px;
+      margin: 2px;
+      background: #1f2937;
+      border: 1px solid #374151;
+      color: #f3f4f6;
+    }
+    .pyramid-base {
+      background: #1d4ed8;
+      border-color: #60a5fa;
+      color: #ffffff;
+    }
+    .pyramid-vertex {
+      background: #eab308;
+      border-color: #fef08a;
+      color: #111827;
+      box-shadow: 0 0 12px rgba(234, 179, 8, 0.45);
+    }
+
+    .blogger-preview-frame {
+      background: #e5e7eb;
+      color: #222;
+      border-radius: 12px;
+      padding: 16px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP NAVBAR -->
+  <header class="bg-slate-900/95 border-b border-slate-800 sticky top-0 z-30 backdrop-blur">
+    <div class="max-w-7xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-400/40 flex items-center justify-center text-amber-400 font-black text-xl shadow-inner">
+          👁️
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-amber-400 uppercase">
+            El Ojo de Horus — Centro de Mando SEO
+          </h1>
+          <p class="text-xs text-slate-400">
+            Auditoría Técnica, Tape Reading y Generador Blogger (Lotto Activo &amp; La Granjita)
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" id="btnLoadSample" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition cursor-pointer">
+          📥 Cargar Ejemplo Real
+        </button>
+        <button type="button" id="btnClearAll" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-rose-950/60 text-slate-300 hover:text-rose-300 text-xs font-semibold border border-slate-700 transition cursor-pointer">
+          🧹 Limpiar
+        </button>
+        <button type="button" id="btnGenerate" class="px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs sm:text-sm font-extrabold shadow-lg shadow-amber-500/20 transition cursor-pointer">
+          ⚡ Auditar y Generar Código
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toastBanner" class="hidden fixed bottom-5 right-5 z-50">
+    <div id="toastContent" class="px-4 py-3 rounded-xl bg-emerald-600 text-white text-sm font-bold shadow-2xl border border-emerald-400/40 flex items-center gap-2">
+      <span id="toastMessage">Listo</span>
+    </div>
+  </div>
+
+  <!-- MAIN WORKSPACE GRID -->
+  <main class="max-w-7xl mx-auto w-full px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 flex-1">
+    <!-- LEFT COLUMN: INPUTS, PYRAMID & EDITORS (5 COLS) -->
+    <section class="lg:col-span-5 space-y-5">
+      <!-- 1. DATES & BANNER IMAGE -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-amber-400 mb-3 flex items-center gap-2">
+          <span>⚙️</span> 1. Cronología e Imagen Cabecera (Sección 1)
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
+          <div>
+            <label for="auditDate" class="block text-xs font-semibold text-slate-400 mb-1">Fecha Jornada Auditada</label>
+            <input type="date" id="auditDate" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-sm text-slate-100 focus:outline-none focus:border-amber-400" />
+            <p id="auditDateLabel" class="text-[11px] text-slate-400 mt-1 truncate">--</p>
+          </div>
+          <div>
+            <label for="targetDate" class="block text-xs font-semibold text-slate-400 mb-1">Fecha Objetivo Proyección</label>
+            <input type="date" id="targetDate" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-sm text-slate-100 focus:outline-none focus:border-amber-400" />
+            <p id="targetDateLabel" class="text-[11px] text-amber-400/90 mt-1 truncate">--</p>
+          </div>
+        </div>
+
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 space-y-2.5 text-xs">
+          <div>
+            <label for="localBannerFile" class="block font-bold text-amber-300 mb-1">
+              🖼️ Subir Miniatura Local (Garantiza descarga PNG sin bloqueo CORS)
+            </label>
+            <div class="flex items-center gap-2">
+              <input type="file" id="localBannerFile" accept="image/*" class="w-full text-xs text-slate-300 file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-amber-500 file:text-slate-950 hover:file:bg-amber-400 cursor-pointer" />
+              <button type="button" id="btnClearLocalBanner" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold whitespace-nowrap cursor-pointer">
+                Quitar
+              </button>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div>
+              <label for="cfgHeaderImg" class="block text-[11px] text-slate-400 mb-1">URL Miniatura para HTML Blogger</label>
+              <input type="url" id="cfgHeaderImg" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-100" />
+            </div>
+            <div>
+              <label for="cfgBloggerUrl" class="block text-[11px] text-slate-400 mb-1">URL Referencia Blogger</label>
+              <input type="url" id="cfgBloggerUrl" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-100" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. RAW RESULTS INPUT -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+            <span>📋</span> 2. Resultados Oficiales del Día
+          </h2>
+          <span id="parsedCountBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+            0 sorteos leídos
+          </span>
+        </div>
+
+        <div>
+          <label for="lottoInput" class="flex items-center justify-between text-xs font-bold text-rose-400 mb-1">
+            <span>🔴 Lotto Activo (Pega los resultados crudos)</span>
+            <span id="lottoCount" class="text-slate-400 font-normal">0 lecturas</span>
+          </label>
+          <textarea id="lottoInput" rows="5" placeholder="Ej:&#10;22 Camello 08:00 AM&#10;26 Vaca 09:00 AM&#10;1 Carnero 10:00 AM..." class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-mono text-slate-200 focus:outline-none focus:border-rose-500"></textarea>
+        </div>
+
+        <div>
+          <label for="granjitaInput" class="flex items-center justify-between text-xs font-bold text-emerald-400 mb-1">
+            <span>🟢 La Granjita (Pega los resultados crudos)</span>
+            <span id="granjitaCount" class="text-slate-400 font-normal">0 lecturas</span>
+          </label>
+          <textarea id="granjitaInput" rows="5" placeholder="Ej:&#10;22 Camello 08:00 AM&#10;27 Perro 09:00 AM&#10;5 Leon 10:00 AM..." class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-mono text-slate-200 focus:outline-none focus:border-emerald-500"></textarea>
+        </div>
+      </div>
+
+      <!-- 3. STATISTICAL DIAGNOSTICS (PYRAMID + TAPE READING + 5 PILLARS) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-4">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+          <span>🧮</span> 3. Motor Estadístico &amp; Selección de los 5 Fijos
+        </h2>
+
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-slate-300">Pirámide Matricial (<span id="pyramidChainText" class="text-amber-400 font-mono">DDMMAAAA</span>)</span>
+            <span class="text-xs font-bold text-amber-400">
+              Bases: <span id="pyramidBasesText" class="text-blue-400">--</span> | Vértice: <span id="pyramidVertexText" class="text-amber-300">--</span>
+            </span>
+          </div>
+          <div id="pyramidContainer" class="flex flex-col items-center justify-center py-1 overflow-x-auto"></div>
+        </div>
+
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 space-y-2">
+          <div class="text-xs font-bold text-slate-300">Conteo de Terminales (0–9) &amp; Señales Detectadas</div>
+          <div id="terminalBars" class="grid grid-cols-5 gap-1.5 text-center text-xs"></div>
+          <div id="signalsSummary" class="text-[11px] text-slate-400 pt-1 border-t border-slate-800/80 leading-relaxed">
+            Pega los resultados y presiona "Auditar y Generar Código" para ver triangulaciones, bloqueos y jalones.
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-slate-300">Los 5 Indicadores (Auto-calculados / Editables)</span>
+            <button type="button" id="btnRecalcPicks" class="text-[11px] font-semibold text-amber-400 hover:underline cursor-pointer">
+              🔄 Recalcular desde Matriz
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 gap-2">
+            <div class="flex items-center justify-between gap-2 bg-slate-950 p-2 rounded-xl border border-purple-900/50">
+              <span class="text-xs font-bold text-purple-300 whitespace-nowrap">🟣 Pilar Deuda Histórica:</span>
+              <select id="pick1" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1 text-xs font-bold text-white w-44"></select>
+            </div>
+            <div class="flex items-center justify-between gap-2 bg-slate-950 p-2 rounded-xl border border-red-900/50">
+              <span class="text-xs font-bold text-red-300 whitespace-nowrap">🔴 Pilar Vértice Simetría:</span>
+              <select id="pick2" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1 text-xs font-bold text-white w-44"></select>
+            </div>
+            <div class="flex items-center justify-between gap-2 bg-slate-950 p-2 rounded-xl border border-orange-900/50">
+              <span class="text-xs font-bold text-orange-300 whitespace-nowrap">🟠 Triangulación VIP:</span>
+              <select id="pick3" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1 text-xs font-bold text-white w-44"></select>
+            </div>
+            <div class="flex items-center justify-between gap-2 bg-slate-950 p-2 rounded-xl border border-amber-900/50">
+              <span class="text-xs font-bold text-amber-300 whitespace-nowrap">🟤 Mecánica de Ruptura:</span>
+              <select id="pick4" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1 text-xs font-bold text-white w-44"></select>
+            </div>
+            <div class="flex items-center justify-between gap-2 bg-slate-950 p-2 rounded-xl border border-sky-900/50">
+              <span class="text-xs font-bold text-sky-300 whitespace-nowrap">🔵 Espejo Acuático:</span>
+              <select id="pick5" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-1 text-xs font-bold text-white w-44"></select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3B. EDICIÓN DIRECTA DE LAS 3 SECCIONES CLAVE -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+            <span>✏️</span> 3B. Edición Directa de las 3 Secciones Clave
+          </h2>
+          <button type="button" id="btnSyncKeyTexts" class="text-[11px] font-semibold text-sky-400 hover:underline cursor-pointer">
+            ⚡ Auto-redactar desde Matriz
+          </button>
+        </div>
+
+        <div>
+          <label for="editBoxHeader" class="block text-[11px] font-bold text-slate-400 mb-1">1. Título Cabecera Caja de los 5 Fijos</label>
+          <input type="text" id="editBoxHeader" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-1.5 text-xs font-semibold text-amber-300 focus:outline-none focus:border-amber-400" />
+        </div>
+
+        <div>
+          <label for="editTapeHeading" class="block text-[11px] font-bold text-slate-400 mb-1">2A. Encabezado Análisis de Cinta</label>
+          <input type="text" id="editTapeHeading" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3 py-1.5 text-xs font-semibold text-slate-100 focus:outline-none focus:border-amber-400" />
+        </div>
+
+        <div>
+          <label for="editTapeP1" class="block text-[11px] font-bold text-slate-400 mb-1">2B. Párrafo 1 — Terminales y Mecánica de Ruptura</label>
+          <textarea id="editTapeP1" rows="3" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-2.5 text-xs text-slate-200 focus:outline-none focus:border-amber-400"></textarea>
+        </div>
+
+        <div>
+          <label for="editTapeP2" class="block text-[11px] font-bold text-slate-400 mb-1">2C. Párrafo 2 — Posicionamiento en la Matriz</label>
+          <textarea id="editTapeP2" rows="2" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-2.5 text-xs text-slate-200 focus:outline-none focus:border-amber-400"></textarea>
+        </div>
+
+        <div>
+          <label for="editHotTip" class="block text-[11px] font-bold text-amber-300 mb-1">3. Texto Cursiva — El Dato Caliente de la Hora</label>
+          <textarea id="editHotTip" rows="3" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-2.5 text-xs italic text-amber-100 focus:outline-none focus:border-amber-400"></textarea>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- RIGHT COLUMN: 3 INDIVIDUAL SECTIONS (PNG + HTML) & SEO METADATA (7 COLS) -->
+    <section class="lg:col-span-7 space-y-5">
+
+      <!-- GLOBAL EXPORT BAR -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-extrabold uppercase tracking-wider text-amber-400">
+            🎨 Salida Visual &amp; Descarga PNG por Sección
+          </h2>
+          <p class="text-xs text-slate-400">
+            Renderizado nativo en Canvas con medidas exactas: 512×582, 540×880 y 672×680 px.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="btnDownloadAllPng" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold shadow-lg shadow-amber-500/20 transition cursor-pointer">
+            🖼️ Descargar las 3 Imágenes PNG
+          </button>
+          <button type="button" id="btnCopyHtml" class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-extrabold shadow-lg shadow-sky-600/20 transition cursor-pointer">
+            📋 Copiar HTML Completo (3 Secciones)
+          </button>
+        </div>
+      </div>
+
+      <!-- SECCIÓN 1: LOS 5 FIJOS (512 x 582 px) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400">Sección 1 — Tarjeta Los 5 Fijos</span>
+            <span class="ml-2 text-[11px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">512 × 582 px</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="btnPngSec1" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition cursor-pointer">
+              📥 Descargar Imagen PNG (Sección 1)
+            </button>
+            <button type="button" id="btnHtmlSec1" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold border border-slate-700 transition cursor-pointer">
+              📋 Copiar HTML
+            </button>
+          </div>
+        </div>
+        <div class="blogger-preview-frame flex justify-center">
+          <canvas id="canvasSec1" width="512" height="582" class="max-w-full h-auto rounded-xl shadow-lg border border-slate-300 bg-white"></canvas>
+        </div>
+      </div>
+
+      <!-- SECCIÓN 2: ANÁLISIS DE CINTA Y DETECCIÓN DE BLOQUEOS (540 x 880 px) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400">Sección 2 — Análisis de Cinta y Detección de Bloqueos</span>
+            <span class="ml-2 text-[11px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">540 × 880 px</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="btnPngSec2" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition cursor-pointer">
+              📥 Descargar Imagen PNG (Sección 2)
+            </button>
+            <button type="button" id="btnHtmlSec2" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold border border-slate-700 transition cursor-pointer">
+              📋 Copiar HTML
+            </button>
+          </div>
+        </div>
+        <div class="blogger-preview-frame flex justify-center">
+          <canvas id="canvasSec2" width="540" height="880" class="max-w-full h-auto rounded-xl shadow-lg border border-slate-300 bg-white"></canvas>
+        </div>
+      </div>
+
+      <!-- SECCIÓN 3: EL DATO CALIENTE DE LA HORA (672 x 680 px) -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-400">Sección 3 — El Dato Caliente de la Hora</span>
+            <span class="ml-2 text-[11px] font-mono px-2 py-0.5 rounded bg-slate-800 text-slate-300">672 × 680 px</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="btnPngSec3" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition cursor-pointer">
+              📥 Descargar Imagen PNG (Sección 3)
+            </button>
+            <button type="button" id="btnHtmlSec3" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold border border-slate-700 transition cursor-pointer">
+              📋 Copiar HTML
+            </button>
+          </div>
+        </div>
+        <div class="blogger-preview-frame flex justify-center">
+          <canvas id="canvasSec3" width="672" height="680" class="max-w-full h-auto rounded-xl shadow-lg border border-slate-300 bg-white"></canvas>
+        </div>
+      </div>
+
+      <!-- COMBINED BLOGGER HTML COLLAPSIBLE VIEW -->
+      <details class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl group">
+        <summary class="text-xs font-bold uppercase tracking-wider text-slate-300 cursor-pointer flex items-center justify-between list-none">
+          <span>💻 Ver Código HTML Combinado de las 3 Secciones (Blogger)</span>
+          <span id="charCountLabel" class="text-[11px] font-mono text-slate-400">0 caracteres ▼</span>
+        </summary>
+        <div class="mt-3">
+          <textarea id="generatedHtmlOutput" readonly rows="12" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs font-mono text-emerald-300 focus:outline-none"></textarea>
+        </div>
+      </details>
+
+      <!-- SEO METADATA CARD -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+            <span>🔍</span> Metadatos SEO (Listos para Blogger)
+          </h2>
+          <button type="button" id="btnCopySeo" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold shadow-lg shadow-emerald-600/20 transition cursor-pointer">
+            📋 Copiar Metadatos SEO
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3 text-xs">
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+            <span class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Título SEO</span>
+            <p id="seoTitleOut" class="text-sm font-bold text-slate-100 select-all">--</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+              <span class="block text-[11px] font-bold uppercase text-slate-400 mb-1">Slug Literal</span>
+              <p id="seoSlugOut" class="text-xs font-mono font-bold text-amber-400 select-all">blog-post_25</p>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+              <span class="block text-[11px] font-bold uppercase text-slate-400 mb-1">URL de Referencia</span>
+              <p id="seoUrlOut" class="text-xs font-mono text-sky-400 truncate select-all">--</p>
+            </div>
+          </div>
+
+          <div class="bg-slate-950 border border-slate-800 rounded-xl p-3">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-[11px] font-bold uppercase text-slate-400">Meta-Descripción (Máx. 160 caracteres recomendado)</span>
+              <span id="metaDescLen" class="text-[11px] font-mono text-slate-400">0/160</span>
+            </div>
+            <p id="seoDescOut" class="text-xs text-slate-200 leading-relaxed select-all">--</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER LEGAL -->
+  <footer class="border-t border-slate-800 bg-slate-950 py-4 px-4 text-center text-xs text-slate-400">
+    El Ojo de Horus — Sistema de Auditoría Estadística y Proyecciones Técnicas. <strong class="text-amber-400">Solo para mayores de 18 años.</strong>
+  </footer>
+
+  <script>
+    const ANIMALS = [
+      { code: "0",   num: 0,  name: "Delfín",    aliases: ["delfin", "delfín", "0 delfin"],         jalones: ["00", "33", "30"], isWater: true },
+      { code: "00",  num: -1, name: "Ballena",   aliases: ["ballena", "00 ballena"],                jalones: ["0", "33", "29"],  isWater: true },
+      { code: "01",  num: 1,  name: "Carnero",   aliases: ["carnero"],                              jalones: ["02", "26", "19"], isWater: false },
+      { code: "02",  num: 2,  name: "Toro",      aliases: ["toro"],                                 jalones: ["01", "26", "05"], isWater: false },
+      { code: "03",  num: 3,  name: "Ciempiés",  aliases: ["ciempies", "ciempiés"],                 jalones: ["13", "23", "33"], isWater: false },
+      { code: "04",  num: 4,  name: "Alacrán",   aliases: ["alacran", "alacrán"],                   jalones: ["14", "24", "34"], isWater: false },
+      { code: "05",  num: 5,  name: "León",      aliases: ["leon", "león"],                         jalones: ["10", "11", "13"], isWater: false },
+      { code: "06",  num: 6,  name: "Rana",      aliases: ["rana"],                                 jalones: ["16", "26", "36"], isWater: true },
+      { code: "07",  num: 7,  name: "Perico",    aliases: ["perico"],                               jalones: ["17", "27", "09"], isWater: false },
+      { code: "08",  num: 8,  name: "Ratón",     aliases: ["raton", "ratón"],                       jalones: ["18", "28", "11"], isWater: false },
+      { code: "09",  num: 9,  name: "Águila",    aliases: ["aguila", "águila"],                     jalones: ["19", "29", "07"], isWater: false },
+      { code: "10",  num: 10, name: "Tigre",     aliases: ["tigre"],                                jalones: ["05", "11", "23"], isWater: false },
+      { code: "11",  num: 11, name: "Gato",      aliases: ["gato"],                                 jalones: ["05", "10", "27"], isWater: false },
+      { code: "12",  num: 12, name: "Caballo",   aliases: ["caballo"],                              jalones: ["18", "22", "23"], isWater: false },
+      { code: "13",  num: 13, name: "Mono",      aliases: ["mono"],                                 jalones: ["05", "23", "35"], isWater: false },
+      { code: "14",  num: 14, name: "Paloma",    aliases: ["paloma"],                               jalones: ["04", "24", "34"], isWater: false },
+      { code: "15",  num: 15, name: "Zorro",     aliases: ["zorro"],                                jalones: ["31", "34", "16"], isWater: false },
+      { code: "16",  num: 16, name: "Oso",       aliases: ["oso"],                                  jalones: ["29", "15", "06"], isWater: false },
+      { code: "17",  num: 17, name: "Pavo",      aliases: ["pavo"],                                 jalones: ["07", "27", "25"], isWater: false },
+      { code: "18",  num: 18, name: "Burro",     aliases: ["burro"],                                jalones: ["12", "23", "28"], isWater: false },
+      { code: "19",  num: 19, name: "Chivo",     aliases: ["chivo"],                                jalones: ["01", "09", "29"], isWater: false },
+      { code: "20",  num: 20, name: "Cochino",   aliases: ["cochino"],                              jalones: ["10", "30", "26"], isWater: false },
+      { code: "21",  num: 21, name: "Gallo",     aliases: ["gallo"],                                jalones: ["12", "25", "31"], isWater: false },
+      { code: "22",  num: 22, name: "Camello",   aliases: ["camello"],                              jalones: ["12", "23", "29"], isWater: false },
+      { code: "23",  num: 23, name: "Cebra",     aliases: ["cebra"],                                jalones: ["12", "10", "22"], isWater: false },
+      { code: "24",  num: 24, name: "Iguana",    aliases: ["iguana"],                               jalones: ["04", "14", "34"], isWater: false },
+      { code: "25",  num: 25, name: "Gallina",   aliases: ["gallina"],                              jalones: ["21", "17", "35"], isWater: false },
+      { code: "26",  num: 26, name: "Vaca",      aliases: ["vaca"],                                 jalones: ["01", "02", "20"], isWater: false },
+      { code: "27",  num: 27, name: "Perro",     aliases: ["perro"],                                jalones: ["11", "05", "17"], isWater: false },
+      { code: "28",  num: 28, name: "Zamuro",    aliases: ["zamuro"],                               jalones: ["08", "18", "09"], isWater: false },
+      { code: "29",  num: 29, name: "Elefante",  aliases: ["elefante"],                             jalones: ["16", "22", "00"], isWater: false },
+      { code: "30",  num: 30, name: "Caimán",    aliases: ["caiman", "caimán"],                     jalones: ["0", "33", "20"],  isWater: true },
+      { code: "31",  num: 31, name: "Lapa",      aliases: ["lapa"],                                 jalones: ["15", "21", "34"], isWater: false },
+      { code: "32",  num: 32, name: "Ardilla",   aliases: ["ardilla"],                              jalones: ["12", "22", "13"], isWater: false },
+      { code: "33",  num: 33, name: "Pescado",   aliases: ["pescado"],                              jalones: ["0", "00", "30"],  isWater: true },
+      { code: "34",  num: 34, name: "Venado",    aliases: ["venado"],                               jalones: ["15", "31", "24"], isWater: false },
+      { code: "35",  num: 35, name: "Jirafa",    aliases: ["jirafa"],                               jalones: ["12", "22", "29"], isWater: false },
+      { code: "36",  num: 36, name: "Culebra",   aliases: ["culebra"],                              jalones: ["06", "16", "26"], isWater: false }
+    ];
+
+    const ANIMAL_BY_CODE = {};
+    ANIMALS.forEach(a => { ANIMAL_BY_CODE[a.code] = a; });
+
+    function getTerminal(code) {
+      if (code === "00" || code === "0") return 0;
+      return parseInt(code, 10) % 10;
+    }
+
+    function normalizeCode(rawNumStr) {
+      if (rawNumStr === "00") return "00";
+      const n = parseInt(rawNumStr, 10);
+      if (isNaN(n)) return null;
+      if (n === 0) return "0";
+      if (n >= 1 && n <= 36) return n < 10 ? `0${n}` : `${n}`;
+      return null;
+    }
+
+    function formatDisplayNumber(code) {
+      return code;
+    }
+
+    const DEFAULT_CONFIG = {
+      bloggerUrl: "https://el-ojo-de-horuss.blogspot.com/2026/11/blog-post_25.html",
+      headerImg: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0ci9V2Eby7seOwwsnykNJ0KSGhD98NEg5WvaV3lP0iAPT35UWBMvl3gwQA0DgAubtyYhNKzBNYAHMIwfKTWUBEHjcR92Tnc735fqplMVhDlhFLj5qPbWCGahw5G_m4ops97W3It7UCzn6XYS-SbfPrQCSOobLXO__ZI1uAOcGzQ-lJ8TDPTlmNMxe1mkc/s1600/07-06-2026.jpg"
+    };
+
+    const STORAGE_KEY = "odh_seo_generator_cfg_v2";
+    let uploadedBannerImage = null;
+    let remoteBannerImage = null;
+
+    function loadConfig() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return { ...DEFAULT_CONFIG };
+        return { ...DEFAULT_CONFIG, ...JSON.parse(raw) };
+      } catch (e) {
+        return { ...DEFAULT_CONFIG };
+      }
+    }
+
+    function applyConfigToInputs(cfg) {
+      document.getElementById("cfgBloggerUrl").value = cfg.bloggerUrl;
+      document.getElementById("cfgHeaderImg").value = cfg.headerImg;
+      loadRemoteBannerForCanvas(cfg.headerImg);
+    }
+
+    function readConfigFromInputs() {
+      return {
+        bloggerUrl: document.getElementById("cfgBloggerUrl").value.trim() || DEFAULT_CONFIG.bloggerUrl,
+        headerImg: document.getElementById("cfgHeaderImg").value.trim() || DEFAULT_CONFIG.headerImg
+      };
+    }
+
+    function loadRemoteBannerForCanvas(url) {
+      if (!url) {
+        remoteBannerImage = null;
+        return;
+      }
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = function () {
+        remoteBannerImage = img;
+        renderAllCanvases();
+      };
+      img.onerror = function () {
+        remoteBannerImage = null;
+        renderAllCanvases();
+      };
+      img.src = url;
+    }
+
+    const DAYS_ES = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+    const MONTHS_ES = [
+      "enero", "febrero", "marzo", "abril", "mayo", "junio",
+      "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"
+    ];
+
+    function capitalize(str) {
+      return str.charAt(0).toUpperCase() + str.slice(1);
+    }
+
+    function parseDateInput(isoStr) {
+      if (!isoStr) return null;
+      const parts = isoStr.split("-");
+      if (parts.length !== 3) return null;
+      const year = parseInt(parts[0], 10);
+      const month = parseInt(parts[1], 10);
+      const day = parseInt(parts[2], 10);
+      const dt = new Date(year, month - 1, day, 12, 0, 0);
+      const dayName = DAYS_ES[dt.getDay()];
+      const monthName = MONTHS_ES[month - 1];
+      const dd = day < 10 ? `0${day}` : `${day}`;
+      const mm = month < 10 ? `0${month}` : `${month}`;
+      const yyyy = `${year}`;
+
+      return {
+        dt,
+        day,
+        month,
+        year,
+        dayName,
+        dayNameCap: capitalize(dayName),
+        monthName,
+        monthNameCap: capitalize(monthName),
+        ddmmaaaa: `${dd}${mm}${yyyy}`,
+        shortLabel: `${capitalize(dayName)} ${day} de ${capitalize(monthName)}`,
+        fullLabel: `${dayName} ${day} de ${monthName} de ${year}`,
+        dayMonthLabel: `${day} de ${capitalize(monthName)}`
+      };
+    }
+
+    function buildDatePyramid(ddmmaaaa) {
+      const clean = (ddmmaaaa || "").replace(/\D/g, "");
+      if (clean.length !== 8) {
+        return { rows: [], bases: [0, 0], vertex: 0, chain: "00000000" };
+      }
+      let currentRow = clean.split("").map(d => parseInt(d, 10));
+      const rows = [currentRow];
+
+      while (currentRow.length > 1) {
+        const nextRow = [];
+        for (let i = 0; i < currentRow.length - 1; i++) {
+          nextRow.push((currentRow[i] + currentRow[i + 1]) % 10);
+        }
+        rows.push(nextRow);
+        currentRow = nextRow;
+      }
+
+      const bases = rows.length >= 2 ? rows[rows.length - 2] : [0, 0];
+      const vertex = rows[rows.length - 1][0];
+      return { rows, bases, vertex, chain: clean };
+    }
+
+    function renderPyramidUI(pyramid) {
+      const container = document.getElementById("pyramidContainer");
+      document.getElementById("pyramidChainText").textContent = pyramid.chain;
+      document.getElementById("pyramidBasesText").textContent = `${pyramid.bases[0]} y ${pyramid.bases[1]}`;
+      document.getElementById("pyramidVertexText").textContent = `${pyramid.vertex}`;
+
+      container.innerHTML = "";
+      pyramid.rows.forEach((row, rIdx) => {
+        const rowDiv = document.createElement("div");
+        rowDiv.className = "flex justify-center";
+        const isBaseRow = rIdx === pyramid.rows.length - 2;
+        const isVertexRow = rIdx === pyramid.rows.length - 1;
+
+        row.forEach(digit => {
+          const span = document.createElement("span");
+          span.className = "pyramid-digit";
+          if (isBaseRow) span.classList.add("pyramid-base");
+          if (isVertexRow) span.classList.add("pyramid-vertex");
+          span.textContent = digit;
+          rowDiv.appendChild(span);
+        });
+        container.appendChild(rowDiv);
+      });
+    }
+
+    const STANDARD_TIMES = [
+      "08:00 AM", "09:00 AM", "10:00 AM", "11:00 AM",
+      "12:00 PM", "01:00 PM", "02:00 PM", "03:00 PM",
+      "04:00 PM", "05:00 PM", "06:00 PM", "07:00 PM"
+    ];
+
+    function stripAccents(str) {
+      return str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    }
+
+    function findAnimalInText(text) {
+      const norm = stripAccents(text);
+      const cleanedNoTime = norm.replace(/\b\d{1,2}:\d{2}\s*(am|pm)?\b/g, " ");
+      const numMatch = cleanedNoTime.match(/\b(00|3[0-6]|[12]\d|0?[0-9])\b/);
+      if (numMatch) {
+        const code = normalizeCode(numMatch[1]);
+        if (code && ANIMAL_BY_CODE[code]) {
+          return ANIMAL_BY_CODE[code];
+        }
+      }
+
+      const sortedByLen = [...ANIMALS].sort((a, b) => b.name.length - a.name.length);
+      for (const animal of sortedByLen) {
+        for (const alias of animal.aliases) {
+          const regex = new RegExp(`\\b${stripAccents(alias)}\\b`, "i");
+          if (regex.test(cleanedNoTime)) {
+            return animal;
+          }
+        }
+      }
+      return null;
+    }
+
+    function parseResultsText(rawText) {
+      if (!rawText || !rawText.trim()) return [];
+      const lines = rawText.split(/\r?\n/).map(l => l.trim()).filter(l => l && l !== "-");
+      const draws = [];
+      let pendingAnimal = null;
+
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i];
+        if (/^(resultados|lotto activo|la granjita|friday|saturday|sunday|monday|tuesday|wednesday|thursday|lunes|martes|miercoles|miércoles|jueves|viernes|sabado|sábado|domingo)/i.test(line) && !/\b(00|[0-3]?\d)\b/.test(line.replace(/202\d/, ""))) {
+          continue;
+        }
+
+        const timeMatch = line.match(/\b(\d{1,2}:\d{2}\s*(?:AM|PM|am|pm)?)\b/);
+        const animalFound = findAnimalInText(line);
+
+        if (animalFound && timeMatch) {
+          draws.push({
+            time: timeMatch[1].toUpperCase(),
+            code: animalFound.code,
+            name: animalFound.name,
+            animal: animalFound
+          });
+          pendingAnimal = null;
+        } else if (animalFound && !timeMatch) {
+          if (pendingAnimal) {
+            draws.push({
+              time: STANDARD_TIMES[draws.length] || `${draws.length + 8}:00`,
+              code: pendingAnimal.code,
+              name: pendingAnimal.name,
+              animal: pendingAnimal
+            });
+          }
+          pendingAnimal = animalFound;
+        } else if (timeMatch && pendingAnimal) {
+          draws.push({
+            time: timeMatch[1].toUpperCase(),
+            code: pendingAnimal.code,
+            name: pendingAnimal.name,
+            animal: pendingAnimal
+          });
+          pendingAnimal = null;
+        }
+      }
+
+      if (pendingAnimal) {
+        draws.push({
+          time: STANDARD_TIMES[draws.length] || `${draws.length + 8}:00`,
+          code: pendingAnimal.code,
+          name: pendingAnimal.name,
+          animal: pendingAnimal
+        });
+      }
+
+      return draws;
+    }
+
+    function analyzeData(lottoDraws, granjitaDraws, targetDateObj, prevPicksRaw) {
+      const pyramid = buildDatePyramid(targetDateObj ? targetDateObj.ddmmaaaa : "29112026");
+      const allDraws = [
+        ...lottoDraws.map(d => ({ ...d, board: "Lotto Activo" })),
+        ...granjitaDraws.map(d => ({ ...d, board: "La Granjita" }))
+      ];
+
+      const freqByCode = {};
+      ANIMALS.forEach(a => { freqByCode[a.code] = { count: 0, lotto: [], granjita: [] }; });
+
+      lottoDraws.forEach(d => {
+        freqByCode[d.code].count++;
+        freqByCode[d.code].lotto.push(d.time);
+      });
+      granjitaDraws.forEach(d => {
+        freqByCode[d.code].count++;
+        freqByCode[d.code].granjita.push(d.time);
+      });
+
+      const terminalCounts = Array(10).fill(0);
+      allDraws.forEach(d => {
+        terminalCounts[getTerminal(d.code)]++;
+      });
+
+      const rankedTerminals = terminalCounts
+        .map((cnt, term) => ({ term, cnt }))
+        .sort((a, b) => b.cnt - a.cnt);
+
+      const topTerminals = rankedTerminals.filter(t => t.cnt > 0).slice(0, 4);
+      const saturatedTerm = rankedTerminals[0] ? rankedTerminals[0].term : 2;
+      const oppositeTerm = (saturatedTerm + 5) % 10;
+      const neighborUp = (saturatedTerm + 1) % 10;
+      const neighborDown = (saturatedTerm + 9) % 10;
+
+      const lottoRepeats = ANIMALS.filter(a => freqByCode[a.code].lotto.length >= 2);
+      const granjitaRepeats = ANIMALS.filter(a => freqByCode[a.code].granjita.length >= 2);
+      const crossHits = ANIMALS.filter(a => freqByCode[a.code].lotto.length >= 1 && freqByCode[a.code].granjita.length >= 1);
+
+      const activeCodes = new Set(allDraws.map(d => d.code));
+      const triangulations = [];
+      if (activeCodes.has("12") && activeCodes.has("18")) {
+        triangulations.push({
+          trigger: "Caballo (12) + Burro (18)",
+          target: ANIMAL_BY_CODE["23"]
+        });
+      }
+      if (activeCodes.has("0") && activeCodes.has("33")) {
+        triangulations.push({
+          trigger: "Delfín (0) + Pescado (33)",
+          target: ANIMAL_BY_CODE["00"]
+        });
+      }
+      if (activeCodes.has("11") && activeCodes.has("27")) {
+        triangulations.push({
+          trigger: "Gato (11) + Perro (27)",
+          target: ANIMAL_BY_CODE["05"]
+        });
+      }
+
+      const absentAnimals = ANIMALS.filter(a => freqByCode[a.code].count === 0);
+
+      const candidateScores = {};
+      ANIMALS.forEach(a => { candidateScores[a.code] = 0; });
+
+      allDraws.forEach(d => {
+        const jalones = d.animal.jalones || [];
+        jalones.forEach((jCode, idx) => {
+          if (candidateScores[jCode] !== undefined) {
+            candidateScores[jCode] += (3 - idx);
+          }
+        });
+      });
+
+      ANIMALS.forEach(a => {
+        const t = getTerminal(a.code);
+        if (t === pyramid.vertex) candidateScores[a.code] += 5;
+        if (pyramid.bases.includes(t)) candidateScores[a.code] += 3;
+        if (t === oppositeTerm) candidateScores[a.code] += 4;
+        if (t === neighborUp || t === neighborDown) candidateScores[a.code] += 2;
+      });
+
+      const used = new Set();
+
+      const debtCandidates = absentAnimals
+        .slice()
+        .sort((a, b) => candidateScores[b.code] - candidateScores[a.code]);
+      let pick1 = debtCandidates.find(a => a.code === "13" && candidateScores["13"] >= 4) || debtCandidates[0] || ANIMAL_BY_CODE["13"];
+      used.add(pick1.code);
+
+      const vertexCandidates = ANIMALS
+        .filter(a => !used.has(a.code))
+        .sort((a, b) => {
+          const aMatch = (getTerminal(a.code) === pyramid.vertex || pyramid.bases.includes(getTerminal(a.code))) ? 6 : 0;
+          const bMatch = (getTerminal(b.code) === pyramid.vertex || pyramid.bases.includes(getTerminal(b.code))) ? 6 : 0;
+          return (candidateScores[b.code] + bMatch) - (candidateScores[a.code] + aMatch);
+        });
+      let pick2 = triangulations.length > 0 && !used.has(triangulations[0].target.code)
+        ? triangulations[0].target
+        : (vertexCandidates[0] || ANIMAL_BY_CODE["23"]);
+      used.add(pick2.code);
+
+      let pick3 = null;
+      for (const tri of triangulations) {
+        if (!used.has(tri.target.code)) {
+          pick3 = tri.target;
+          break;
+        }
+      }
+      if (!pick3) {
+        const vipPool = ["00", "23", "05", "35", "04", "30"];
+        const bestVip = vipPool.find(c => !used.has(c) && absentAnimals.some(a => a.code === c)) || vipPool.find(c => !used.has(c));
+        pick3 = ANIMAL_BY_CODE[bestVip] || ANIMALS.find(a => !used.has(a.code));
+      }
+      used.add(pick3.code);
+
+      const ruptureCandidates = ANIMALS
+        .filter(a => !used.has(a.code) && (getTerminal(a.code) === oppositeTerm || getTerminal(a.code) === neighborUp || getTerminal(a.code) === neighborDown))
+        .sort((a, b) => candidateScores[b.code] - candidateScores[a.code]);
+      let pick4 = ruptureCandidates[0] || ANIMALS.find(a => !used.has(a.code));
+      used.add(pick4.code);
+
+      const waterPool = ["0", "00", "30", "33", "06"];
+      const waterCandidates = waterPool
+        .map(c => ANIMAL_BY_CODE[c])
+        .filter(a => a && !used.has(a.code))
+        .sort((a, b) => (absentAnimals.some(x => x.code === b.code) ? 5 : 0) + candidateScores[b.code] - ((absentAnimals.some(x => x.code === a.code) ? 5 : 0) + candidateScores[a.code]));
+      let pick5 = waterCandidates[0] || ANIMALS.find(a => !used.has(a.code));
+      used.add(pick5.code);
+
+      const prevHits = [];
+
+      return {
+        pyramid,
+        allDraws,
+        lottoDraws,
+        granjitaDraws,
+        freqByCode,
+        terminalCounts,
+        topTerminals,
+        saturatedTerm,
+        oppositeTerm,
+        neighborUp,
+        neighborDown,
+        lottoRepeats,
+        granjitaRepeats,
+        crossHits,
+        triangulations,
+        absentAnimals,
+        prevHits,
+        defaultPicks: [pick1, pick2, pick3, pick4, pick5]
+      };
+    }
+
+    const SHARED_KEY_STYLES = `<style>
+  .odh-key-wrap { font-family: 'Segoe UI', Arial, sans-serif; max-width: 100%; margin: 0 auto 20px auto; color: #333333; }
+  .proyeccion-box { background: #ffffff; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.12); overflow: hidden; margin-bottom: 24px; border: 1px solid #e0e0e0; max-width: 512px; margin-left: auto; margin-right: auto; }
+  .proyeccion-header { background: #1a1a1a; color: #ffeb3b; text-align: center; padding: 18px 15px; font-size: 19px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.8px; }
+  .proyeccion-banner-img { display: block; max-width: 300px; width: 100%; height: auto; margin: 0 auto 14px auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.35); }
+  .proyeccion-item { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-bottom: 1px solid #eeeeee; background: #ffffff; }
+  .proyeccion-item:last-child { border-bottom: none; }
+  .tipo { font-weight: 700; color: #333333; font-size: 15px; }
+  .animalito { font-weight: 900; font-size: 17px; padding: 7px 16px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); color: #ffffff; white-space: nowrap; }
+  .c1 { background: #6A1B9A; }
+  .c2 { background: #C62828; }
+  .c3 { background: #E65100; }
+  .c4 { background: #795548; }
+  .c5 { background: #0288D1; }
+  .contenido-seo { font-family: Arial, sans-serif; font-size: 16px; line-height: 1.65; color: #333333; max-width: 540px; margin: 0 auto 24px auto; padding: 6px 4px; }
+  .contenido-seo h2 { color: #1a1a1a; font-size: 23px; font-weight: 800; border-bottom: 3px solid #ffeb3b; padding-bottom: 8px; margin-top: 10px; margin-bottom: 16px; }
+  .contenido-seo p { margin: 0 0 14px 0; }
+  .dato-curioso { background: #fffde7; border-left: 5px solid #fbc02d; padding: 18px 20px; margin: 22px auto; border-radius: 4px; font-style: italic; color: #333333; max-width: 672px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); font-family: 'Segoe UI', Arial, sans-serif; font-size: 16px; line-height: 1.65; }
+  .dato-curioso-title { font-weight: 800; font-style: italic; color: #222222; margin-bottom: 6px; display: block; }
+  .odh-legal-note { text-align: center; font-size: 12px; font-weight: 700; color: #555555; padding: 8px 12px; margin-top: 8px; }
+</style>`;
+
+    function buildSection1Html(targetDate, selectedPicks, cfg, customTexts) {
+      const [p1, p2, p3, p4, p5] = selectedPicks;
+      const boxHeader = customTexts.boxHeader || `📊 LOS 5 FIJOS DEL ${targetDate.shortLabel.toUpperCase()}`;
+      return `${SHARED_KEY_STYLES}
+<div class="proyeccion-box">
+  <div class="proyeccion-header">
+    <a href="${cfg.headerImg}" target="_blank" rel="nofollow">
+      <img class="proyeccion-banner-img" alt="${boxHeader}" src="${cfg.headerImg}" />
+    </a>
+    ${boxHeader}
+  </div>
+  <div class="proyeccion-item"><span class="tipo">Pilar Deuda Histórica:</span><span class="animalito c1">${formatDisplayNumber(p1.code)} ${p1.name}</span></div>
+  <div class="proyeccion-item"><span class="tipo">Pilar Vértice Simetría:</span><span class="animalito c2">${formatDisplayNumber(p2.code)} ${p2.name}</span></div>
+  <div class="proyeccion-item"><span class="tipo">Triangulación VIP:</span><span class="animalito c3">${formatDisplayNumber(p3.code)} ${p3.name}</span></div>
+  <div class="proyeccion-item"><span class="tipo">Mecánica de Ruptura:</span><span class="animalito c4">${formatDisplayNumber(p4.code)} ${p4.name}</span></div>
+  <div class="proyeccion-item"><span class="tipo">Espejo Acuático:</span><span class="animalito c5">${formatDisplayNumber(p5.code)} ${p5.name}</span></div>
+  <div class="odh-legal-note">Solo para mayores de 18 años.</div>
+</div>`;
+    }
+
+    function buildSection2Html(targetDate, customTexts) {
+      const tapeHeading = customTexts.tapeHeading || `📉 Análisis de Cinta y Detección de Bloqueos para el ${targetDate.dayNameCap}`;
+      return `${SHARED_KEY_STYLES}
+<div class="contenido-seo">
+  <h2>${tapeHeading}</h2>
+  <p>${customTexts.tapeP1 || ""}</p>
+  <p>${customTexts.tapeP2 || ""}</p>
+  <div class="odh-legal-note">Solo para mayores de 18 años.</div>
+</div>`;
+    }
+
+    function buildSection3Html(customTexts) {
+      return `${SHARED_KEY_STYLES}
+<div class="dato-curioso">
+  <span class="dato-curioso-title">💡 El Dato Caliente de la Hora:</span>
+  <em>${customTexts.hotTip || ""}</em>
+  <div class="odh-legal-note" style="font-style: normal; text-align: left; padding-left: 0;">Solo para mayores de 18 años.</div>
+</div>`;
+    }
+
+    function buildKeySectionsHtml(analysis, auditDate, targetDate, selectedPicks, cfg, customTexts) {
+      const [p1, p2, p3, p4, p5] = selectedPicks;
+      const boxHeader = customTexts.boxHeader || `📊 LOS 5 FIJOS DEL ${targetDate.shortLabel.toUpperCase()}`;
+      const tapeHeading = customTexts.tapeHeading || `📉 Análisis de Cinta y Detección de Bloqueos para el ${targetDate.dayNameCap}`;
+
+      return `<!-- 3 SECCIONES CLAVE - EL OJO DE HORUS (${targetDate.fullLabel}) -->
+${SHARED_KEY_STYLES}
+<div class="odh-key-wrap">
+  <!-- SECCIÓN 1: CAJA VISUAL DE LOS 5 FIJOS -->
+  <div class="proyeccion-box">
+    <div class="proyeccion-header">
+      <a href="${cfg.headerImg}" target="_blank" rel="nofollow">
+        <img class="proyeccion-banner-img" alt="${boxHeader}" src="${cfg.headerImg}" />
+      </a>
+      ${boxHeader}
+    </div>
+    <div class="proyeccion-item"><span class="tipo">Pilar Deuda Histórica:</span><span class="animalito c1">${formatDisplayNumber(p1.code)} ${p1.name}</span></div>
+    <div class="proyeccion-item"><span class="tipo">Pilar Vértice Simetría:</span><span class="animalito c2">${formatDisplayNumber(p2.code)} ${p2.name}</span></div>
+    <div class="proyeccion-item"><span class="tipo">Triangulación VIP:</span><span class="animalito c3">${formatDisplayNumber(p3.code)} ${p3.name}</span></div>
+    <div class="proyeccion-item"><span class="tipo">Mecánica de Ruptura:</span><span class="animalito c4">${formatDisplayNumber(p4.code)} ${p4.name}</span></div>
+    <div class="proyeccion-item"><span class="tipo">Espejo Acuático:</span><span class="animalito c5">${formatDisplayNumber(p5.code)} ${p5.name}</span></div>
+  </div>
+
+  <!-- SECCIÓN 2: ANÁLISIS DE CINTA Y DETECCIÓN DE BLOQUEOS -->
+  <div class="contenido-seo">
+    <h2>${tapeHeading}</h2>
+    <p>${customTexts.tapeP1 || ""}</p>
+    <p>${customTexts.tapeP2 || ""}</p>
+  </div>
+
+  <!-- SECCIÓN 3: EL DATO CALIENTE DE LA HORA -->
+  <div class="dato-curioso">
+    <span class="dato-curioso-title">💡 El Dato Caliente de la Hora:</span>
+    <em>${customTexts.hotTip || ""}</em>
+  </div>
+
+  <div class="odh-legal-note">Solo para mayores de 18 años.</div>
+</div>`;
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r, fillStyle, strokeStyle = null, lineWidth = 1) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+      if (fillStyle) {
+        ctx.fillStyle = fillStyle;
+        ctx.fill();
+      }
+      if (strokeStyle) {
+        ctx.strokeStyle = strokeStyle;
+        ctx.lineWidth = lineWidth;
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function parseRichRuns(htmlStr) {
+      const clean = (htmlStr || "")
+        .replace(/<br\s*\/?>/gi, "\n")
+        .replace(/&nbsp;/gi, " ")
+        .replace(/&amp;/gi, "&")
+        .replace(/&quot;/gi, '"');
+      const parts = clean.split(/(<\/?strong>|<\/?b>)/gi);
+      const runs = [];
+      let bold = false;
+      for (const part of parts) {
+        if (/^<(strong|b)>$/i.test(part)) {
+          bold = true;
+        } else if (/^<\/(strong|b)>$/i.test(part)) {
+          bold = false;
+        } else {
+          const text = part.replace(/<[^>]+>/g, "");
+          if (text) runs.push({ text, bold });
+        }
+      }
+      return runs;
+    }
+
+    function drawRichParagraph(ctx, htmlText, x, startY, maxWidth, lineHeight, fontSize, fontFamily, baseStyle = "normal", textColor = "#333333") {
+      const runs = parseRichRuns(htmlText);
+      const tokens = [];
+      runs.forEach(r => {
+        const words = r.text.split(/(\s+)/);
+        words.forEach(w => {
+          if (w !== "") tokens.push({ word: w, bold: r.bold });
+        });
+      });
+
+      let curX = x;
+      let curY = startY;
+
+      for (const tok of tokens) {
+        if (tok.word.includes("\n")) {
+          const lines = tok.word.split("\n");
+          curY += lineHeight * (lines.length - 1);
+          curX = x;
+          continue;
+        }
+        const weight = tok.bold ? "700" : "400";
+        ctx.font = `${baseStyle} ${weight} ${fontSize}px ${fontFamily}`;
+        const wWidth = ctx.measureText(tok.word).width;
+
+        if (/^\s+$/.test(tok.word) && curX === x) {
+          continue;
+        }
+        if (curX + wWidth > x + maxWidth && curX > x) {
+          curY += lineHeight;
+          curX = x;
+          if (/^\s+$/.test(tok.word)) continue;
+        }
+        ctx.fillStyle = textColor;
+        ctx.fillText(tok.word, curX, curY);
+        curX += wWidth;
+      }
+      return curY + lineHeight;
+    }
+
+    function drawWrappedPlainText(ctx, text, x, startY, maxWidth, lineHeight, fontSpec, color, align = "left") {
+      ctx.save();
+      ctx.font = fontSpec;
+      ctx.fillStyle = color;
+      ctx.textAlign = align;
+      const words = (text || "").split(/\s+/);
+      let line = "";
+      let y = startY;
+
+      for (let i = 0; i < words.length; i++) {
+        const testLine = line ? `${line} ${words[i]}` : words[i];
+        const testW = ctx.measureText(testLine).width;
+        if (testW > maxWidth && line) {
+          ctx.fillText(line, x, y);
+          line = words[i];
+          y += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      if (line) {
+        ctx.fillText(line, x, y);
+        y += lineHeight;
+      }
+      ctx.restore();
+      return y;
+    }
+
+    function renderCanvasSection1(targetDate, selectedPicks, customTexts) {
+      const canvas = document.getElementById("canvasSec1");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const W = 512;
+      const H = 582;
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, W, H);
+
+      const headerH = 256;
+      ctx.fillStyle = "#1a1a1a";
+      ctx.fillRect(0, 0, W, headerH);
+
+      const imgW = 256;
+      const imgH = 144;
+      const imgX = (W - imgW) / 2;
+      const imgY = 38;
+      const activeBanner = uploadedBannerImage || remoteBannerImage;
+
+      if (activeBanner) {
+        try {
+          ctx.drawImage(activeBanner, imgX, imgY, imgW, imgH);
+        } catch (e) {
+          drawFallbackBannerArt(ctx, imgX, imgY, imgW, imgH, selectedPicks[0]);
+        }
+      } else {
+        drawFallbackBannerArt(ctx, imgX, imgY, imgW, imgH, selectedPicks[0]);
+      }
+
+      const rawTitle = (customTexts.boxHeader || `LOS 5 FIJOS DEL ${targetDate.shortLabel.toUpperCase()}`)
+        .replace(/^📊\s*/, "")
+        .toUpperCase();
+      ctx.save();
+      ctx.font = "900 17px 'Segoe UI', Arial, sans-serif";
+      ctx.fillStyle = "#ffeb3b";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(`📊 ${rawTitle}`, W / 2, 222, W - 28);
+      ctx.restore();
+
+      const [p1, p2, p3, p4, p5] = selectedPicks;
+      const rows = [
+        { label: "Pilar Deuda Histórica:", animal: p1, color: "#6A1B9A" },
+        { label: "Pilar Vértice Simetría:", animal: p2, color: "#C62828" },
+        { label: "Triangulación VIP:", animal: p3, color: "#E65100" },
+        { label: "Mecánica de Ruptura:", animal: p4, color: "#795548" },
+        { label: "Espejo Acuático:", animal: p5, color: "#0288D1" }
+      ];
+
+      const startRowsY = headerH;
+      const rowH = 60;
+
+      rows.forEach((row, idx) => {
+        const yTop = startRowsY + idx * rowH;
+        const yMid = yTop + rowH / 2;
+
+        if (idx < rows.length - 1) {
+          ctx.strokeStyle = "#eeeeee";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(0, yTop + rowH);
+          ctx.lineTo(W, yTop + rowH);
+          ctx.stroke();
+        }
+
+        ctx.save();
+        ctx.font = "700 14.5px 'Segoe UI', Arial, sans-serif";
+        ctx.fillStyle = "#444444";
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillText(row.label, 20, yMid);
+        ctx.restore();
+
+        const badgeText = `${formatDisplayNumber(row.animal.code)} ${row.animal.name}`;
+        ctx.save();
+        ctx.font = "900 15.5px 'Segoe UI', Arial, sans-serif";
+        const textW = ctx.measureText(badgeText).width;
+        const pillW = Math.max(96, textW + 28);
+        const pillH = 34;
+        const pillX = W - 20 - pillW;
+        const pillY = yMid - pillH / 2;
+
+        drawRoundRect(ctx, pillX, pillY, pillW, pillH, 8, row.color);
+
+        ctx.fillStyle = "#ffffff";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(badgeText, pillX + pillW / 2, yMid + 0.5);
+        ctx.restore();
+      });
+
+      ctx.save();
+      ctx.font = "700 11px 'Segoe UI', Arial, sans-serif";
+      ctx.fillStyle = "#666666";
+      ctx.textAlign = "center";
+      ctx.fillText("Solo para mayores de 18 años.", W / 2, H - 9);
+      ctx.restore();
+    }
+
+    function drawFallbackBannerArt(ctx, x, y, w, h, mainAnimal) {
+      ctx.save();
+      const grad = ctx.createLinearGradient(x, y, x + w, y + h);
+      grad.addColorStop(0, "#0f172a");
+      grad.addColorStop(0.5, "#1e1b4b");
+      grad.addColorStop(1, "#311042");
+      ctx.fillStyle = grad;
+      ctx.fillRect(x, y, w, h);
+
+      ctx.strokeStyle = "#f59e0b";
+      ctx.lineWidth = 2;
+      ctx.strokeRect(x + 1, y + 1, w - 2, h - 2);
+
+      ctx.beginPath();
+      ctx.arc(x + w / 2, y + h / 2 - 10, 36, 0, Math.PI * 2);
+      ctx.fillStyle = "#16a34a";
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#fde047";
+      ctx.stroke();
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 22px 'Segoe UI', Arial, sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(mainAnimal ? mainAnimal.code : "13", x + w / 2, y + h / 2 - 10);
+
+      ctx.fillStyle = "#ffeb3b";
+      ctx.font = "900 13px 'Segoe UI', Arial, sans-serif";
+      ctx.fillText("EL OJO DE HORUS • AUDITORÍA VIP", x + w / 2, y + h - 18);
+      ctx.restore();
+    }
+
+    function renderCanvasSection2(targetDate, customTexts) {
+      const canvas = document.getElementById("canvasSec2");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const W = 540;
+      const H = 880;
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, W, H);
+
+      const padX = 28;
+      const contentW = W - padX * 2;
+      const headingText = (customTexts.tapeHeading || `📉 Análisis de Cinta y Detección de Bloqueos para el ${targetDate.dayNameCap}`);
+
+      let curY = 48;
+      curY = drawWrappedPlainText(
+        ctx,
+        headingText,
+        padX,
+        curY,
+        contentW,
+        36,
+        "800 26px 'Segoe UI', Arial, sans-serif",
+        "#1a1a1a",
+        "left"
+      );
+
+      const lineY = curY - 12;
+      ctx.strokeStyle = "#ffeb3b";
+      ctx.lineWidth = 3.5;
+      ctx.beginPath();
+      ctx.moveTo(padX, lineY);
+      ctx.lineTo(W - padX, lineY);
+      ctx.stroke();
+
+      curY = lineY + 34;
+      curY = drawRichParagraph(
+        ctx,
+        customTexts.tapeP1 || "",
+        padX,
+        curY,
+        contentW,
+        30,
+        18.5,
+        "'Segoe UI', Arial, sans-serif",
+        "normal",
+        "#333333"
+      );
+
+      curY += 16;
+      curY = drawRichParagraph(
+        ctx,
+        customTexts.tapeP2 || "",
+        padX,
+        curY,
+        contentW,
+        30,
+        18.5,
+        "'Segoe UI', Arial, sans-serif",
+        "normal",
+        "#333333"
+      );
+
+      ctx.save();
+      ctx.font = "700 12px 'Segoe UI', Arial, sans-serif";
+      ctx.fillStyle = "#666666";
+      ctx.textAlign = "left";
+      ctx.fillText("Solo para mayores de 18 años.", padX, H - 22);
+      ctx.restore();
+    }
+
+    function renderCanvasSection3(customTexts) {
+      const canvas = document.getElementById("canvasSec3");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const W = 672;
+      const H = 680;
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, W, H);
+
+      const boxX = 36;
+      const boxY = 36;
+      const boxW = W - 72;
+      const boxH = H - 72;
+
+      drawRoundRect(ctx, boxX, boxY, boxW, boxH, 8, "#fffde7");
+
+      ctx.save();
+      ctx.fillStyle = "#fbc02d";
+      ctx.beginPath();
+      ctx.moveTo(boxX + 4, boxY);
+      ctx.lineTo(boxX + 10, boxY);
+      ctx.lineTo(boxX + 10, boxY + boxH);
+      ctx.lineTo(boxX + 4, boxY + boxH);
+      ctx.quadraticCurveTo(boxX, boxY + boxH, boxX, boxY + boxH - 4);
+      ctx.lineTo(boxX, boxY + 4);
+      ctx.quadraticCurveTo(boxX, boxY, boxX + 4, boxY);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+
+      const textX = boxX + 38;
+      const textMaxW = boxW - 72;
+
+      ctx.save();
+      ctx.font = "italic 800 22px 'Segoe UI', Arial, sans-serif";
+      ctx.fillStyle = "#222222";
+      ctx.textAlign = "left";
+      ctx.fillText("💡 El Dato Caliente de la Hora:", textX, boxY + 56);
+      ctx.restore();
+
+      const hotText = (customTexts.hotTip || "").replace(/<[^>]+>/g, "");
+      drawWrappedPlainText(
+        ctx,
+        hotText,
+        textX,
+        boxY + 98,
+        textMaxW,
+        36,
+        "italic 400 21px 'Segoe UI', Arial, sans-serif",
+        "#333333",
+        "left"
+      );
+
+      ctx.save();
+      ctx.font = "700 12px 'Segoe UI', Arial, sans-serif";
+      ctx.fillStyle = "#666666";
+      ctx.textAlign = "left";
+      ctx.fillText("Solo para mayores de 18 años.", textX, boxY + boxH - 22);
+      ctx.restore();
+    }
+
+    function renderAllCanvases() {
+      const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+      const selectedPicks = getSelectedPicks();
+      const customTexts = readCustomKeyTexts();
+      renderCanvasSection1(targetDate, selectedPicks, customTexts);
+      renderCanvasSection2(targetDate, customTexts);
+      renderCanvasSection3(customTexts);
+    }
+
+    function downloadCanvasPng(canvasId, filename) {
+      const canvas = document.getElementById(canvasId);
+      if (!canvas) return;
+      try {
+        const dataUrl = canvas.toDataURL("image/png");
+        const link = document.createElement("a");
+        link.download = filename;
+        link.href = dataUrl;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        showToast(`✅ Imagen descargada: ${filename}`);
+      } catch (err) {
+        showToast("No se pudo exportar la imagen PNG.", true);
+      }
+    }
+
+    function generateDefaultKeyTexts(analysis, auditDate, targetDate, selectedPicks) {
+      const [p1, p2, p3, p4, p5] = selectedPicks;
+      const topTermsStr = analysis.topTerminals.length > 0
+        ? analysis.topTerminals.map(t => t.term).join(", ")
+        : `${analysis.pyramid.bases[0]}, ${analysis.pyramid.bases[1]} y ${analysis.pyramid.vertex}`;
+
+      const sampleEvents = [];
+      if (analysis.lottoDraws[0]) {
+        sampleEvents.push(`${analysis.lottoDraws[0].name} ${analysis.lottoDraws[0].code} abriendo Lotto Activo`);
+      }
+      analysis.crossHits.slice(0, 2).forEach(a => {
+        sampleEvents.push(`${a.name} ${a.code} repitiendo en ambas pizarras`);
+      });
+      const allRepeats = [
+        ...analysis.lottoRepeats.map(a => ({ a, board: "Lotto Activo" })),
+        ...analysis.granjitaRepeats.map(a => ({ a, board: "La Granjita" }))
+      ];
+      allRepeats.slice(0, 1).forEach(r => {
+        sampleEvents.push(`${r.a.name} ${r.a.code} marcando doble salida en ${r.board}`);
+      });
+      if (analysis.granjitaDraws.length > 0) {
+        const lastG = analysis.granjitaDraws[analysis.granjitaDraws.length - 1];
+        sampleEvents.push(`${lastG.name} ${lastG.code} cerrando en La Granjita`);
+      }
+      const eventsSentence = sampleEvents.length > 0
+        ? `(${sampleEvents.join(", ")})`
+        : `(con alta concentración de frecuencia en los bloques del día)`;
+
+      const tapeP1 = `En la lectura de cinta del ${auditDate.dayName} detectamos una fuerte concentración en la <strong>Terminal ${topTermsStr}</strong> ${eventsSentence}. Aplicando la <strong>Mecánica de Ruptura</strong>, el algoritmo libera presión por el 'Salto al Opuesto' y 'Salto al Vecino' impulsando la tracción hacia el <strong>${p4.name} (${p4.code})</strong> y el <strong>${p5.name} (${p5.code})</strong>, reforzando la continuidad del <strong>${p1.name} (${p1.code})</strong> y la proyección del <strong>${p2.name} (${p2.code})</strong> y el <strong>${p3.name} (${p3.code})</strong>.`;
+
+      const tapeP2 = `Asimismo, la lectura de cierre del ${auditDate.dayName} y el cálculo matricial (${targetDate.ddmmaaaa} con Vértice ${analysis.pyramid.vertex}) posicionan al <strong>${p1.name} (${p1.code})</strong> y al <strong>${p2.name} (${p2.code})</strong> al frente de la matriz de datos para la jornada de este ${targetDate.dayName}.`;
+
+      const anchorA = analysis.crossHits[0] || analysis.lottoDraws[0] || p2;
+      const anchorB = (analysis.lottoDraws[analysis.lottoDraws.length - 1] && analysis.lottoDraws[analysis.lottoDraws.length - 1].code !== anchorA.code)
+        ? analysis.lottoDraws[analysis.lottoDraws.length - 1]
+        : (analysis.granjitaDraws[analysis.granjitaDraws.length - 1] || p4);
+
+      const hotTip = `¡Mucho ojo aquí, jugador! Cuando el ${anchorA.name.toUpperCase()} (${anchorA.code}) te marca la pauta en la cinta y el ${anchorB.name.toUpperCase()} (${anchorB.code}) te cierra la jornada del ${auditDate.dayName}, la matriz de datos aprieta la lectura y deja marcadas las líneas de arrastre. Para destrabar la lectura este ${targetDate.dayName} desde temprano, el algoritmo siempre busca la rápida descarga del ${p2.name.toUpperCase()} (${p2.code}) o el cruce directo del ${p1.name.toUpperCase()} (${p1.code}). ¡Muy atento desde el primer sorteo de las 08:00 AM para confirmar la proyección!`;
+
+      return {
+        boxHeader: `📊 LOS 5 FIJOS DEL ${targetDate.shortLabel.toUpperCase()}`,
+        tapeHeading: `📉 Análisis de Cinta y Detección de Bloqueos para el ${targetDate.dayNameCap}`,
+        tapeP1,
+        tapeP2,
+        hotTip
+      };
+    }
+
+    function readCustomKeyTexts() {
+      return {
+        boxHeader: document.getElementById("editBoxHeader").value,
+        tapeHeading: document.getElementById("editTapeHeading").value,
+        tapeP1: document.getElementById("editTapeP1").value,
+        tapeP2: document.getElementById("editTapeP2").value,
+        hotTip: document.getElementById("editHotTip").value
+      };
+    }
+
+    function syncKeyTextsFromMatrix(force = true) {
+      if (!currentAnalysis) return;
+      const auditDate = parseDateInput(document.getElementById("auditDate").value) || parseDateInput("2026-11-28");
+      const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+      const selectedPicks = getSelectedPicks();
+      const generated = generateDefaultKeyTexts(currentAnalysis, auditDate, targetDate, selectedPicks);
+
+      if (force || !document.getElementById("editBoxHeader").value.trim()) {
+        document.getElementById("editBoxHeader").value = generated.boxHeader;
+      }
+      if (force || !document.getElementById("editTapeHeading").value.trim()) {
+        document.getElementById("editTapeHeading").value = generated.tapeHeading;
+      }
+      if (force || !document.getElementById("editTapeP1").value.trim()) {
+        document.getElementById("editTapeP1").value = generated.tapeP1;
+      }
+      if (force || !document.getElementById("editTapeP2").value.trim()) {
+        document.getElementById("editTapeP2").value = generated.tapeP2;
+      }
+      if (force || !document.getElementById("editHotTip").value.trim()) {
+        document.getElementById("editHotTip").value = generated.hotTip;
+      }
+    }
+
+    let currentAnalysis = null;
+
+    function showToast(msg, isError = false) {
+      const banner = document.getElementById("toastBanner");
+      const content = document.getElementById("toastContent");
+      const text = document.getElementById("toastMessage");
+      text.textContent = msg;
+      content.className = isError
+        ? "px-4 py-3 rounded-xl bg-rose-600 text-white text-sm font-bold shadow-2xl border border-rose-400/40 flex items-center gap-2"
+        : "px-4 py-3 rounded-xl bg-emerald-600 text-white text-sm font-bold shadow-2xl border border-emerald-400/40 flex items-center gap-2";
+      banner.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        banner.classList.add("hidden");
+      }, 2800);
+    }
+
+    function copyTextFallback(text, successMsg) {
+      const tempArea = document.createElement("textarea");
+      tempArea.value = text;
+      tempArea.style.position = "fixed";
+      tempArea.style.left = "-9999px";
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (err) {
+        showToast("No se pudo copiar automáticamente. Selecciona el texto manualmente.", true);
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function populatePickSelects() {
+      const ids = ["pick1", "pick2", "pick3", "pick4", "pick5"];
+      ids.forEach(id => {
+        const sel = document.getElementById(id);
+        sel.innerHTML = "";
+        ANIMALS.forEach(a => {
+          const opt = document.createElement("option");
+          opt.value = a.code;
+          opt.textContent = `${a.code} ${a.name}`;
+          sel.appendChild(opt);
+        });
+      });
+    }
+
+    function setSelectedPicks(picks) {
+      const ids = ["pick1", "pick2", "pick3", "pick4", "pick5"];
+      picks.forEach((p, idx) => {
+        if (p && document.getElementById(ids[idx])) {
+          document.getElementById(ids[idx]).value = p.code;
+        }
+      });
+    }
+
+    function getSelectedPicks() {
+      const ids = ["pick1", "pick2", "pick3", "pick4", "pick5"];
+      return ids.map(id => ANIMAL_BY_CODE[document.getElementById(id).value] || ANIMALS[0]);
+    }
+
+    function updateTerminalBarsUI(analysis) {
+      const container = document.getElementById("terminalBars");
+      container.innerHTML = "";
+      analysis.terminalCounts.forEach((cnt, term) => {
+        const isHot = cnt >= 3;
+        const box = document.createElement("div");
+        box.className = isHot
+          ? "p-1.5 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-300 font-bold"
+          : "p-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300";
+        box.innerHTML = `<div class="text-[10px] text-slate-400">T-${term}</div><div class="text-xs font-extrabold">${cnt}</div>`;
+        container.appendChild(box);
+      });
+
+      const signals = [];
+      signals.push(`<strong>Terminal dominante:</strong> T-${analysis.saturatedTerm} → Opuesto Regla del 5: <strong>T-${analysis.oppositeTerm}</strong> | Vecinos: <strong>T-${analysis.neighborDown} / T-${analysis.neighborUp}</strong>.`);
+      if (analysis.triangulations.length > 0) {
+        signals.push(`<strong>Triangulación VIP activa:</strong> ${analysis.triangulations.map(t => `${t.trigger} → ${t.target.code} ${t.target.name}`).join(" | ")}.`);
+      }
+      if (analysis.crossHits.length > 0) {
+        signals.push(`<strong>Sincronía cruzada:</strong> ${analysis.crossHits.map(a => `${a.code} ${a.name}`).join(", ")}.`);
+      }
+      document.getElementById("signalsSummary").innerHTML = signals.join("<br/>");
+    }
+
+    function runAuditAndRender(recalcPicks = true) {
+      const cfg = readConfigFromInputs();
+      const auditDate = parseDateInput(document.getElementById("auditDate").value) || parseDateInput("2026-11-28");
+      const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+
+      document.getElementById("auditDateLabel").textContent = auditDate.fullLabel;
+      document.getElementById("targetDateLabel").textContent = `${targetDate.fullLabel} (${targetDate.ddmmaaaa})`;
+
+      const lottoDraws = parseResultsText(document.getElementById("lottoInput").value);
+      const granjitaDraws = parseResultsText(document.getElementById("granjitaInput").value);
+      const prevPicksEl = document.getElementById("prevPicksInput");
+      const prevPicksRaw = prevPicksEl ? prevPicksEl.value : "";
+
+      document.getElementById("lottoCount").textContent = `${lottoDraws.length} lecturas`;
+      document.getElementById("granjitaCount").textContent = `${granjitaDraws.length} lecturas`;
+      document.getElementById("parsedCountBadge").textContent = `${lottoDraws.length + granjitaDraws.length} sorteos leídos`;
+
+      currentAnalysis = analyzeData(lottoDraws, granjitaDraws, targetDate, prevPicksRaw);
+      renderPyramidUI(currentAnalysis.pyramid);
+      updateTerminalBarsUI(currentAnalysis);
+
+      if (recalcPicks) {
+        setSelectedPicks(currentAnalysis.defaultPicks);
+      }
+
+      syncKeyTextsFromMatrix(recalcPicks);
+      renderOutputOnly();
+    }
+
+    function renderOutputOnly() {
+      if (!currentAnalysis) return;
+      const cfg = readConfigFromInputs();
+      const auditDate = parseDateInput(document.getElementById("auditDate").value) || parseDateInput("2026-11-28");
+      const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+      const selectedPicks = getSelectedPicks();
+      const customTexts = readCustomKeyTexts();
+
+      const htmlOut = buildKeySectionsHtml(currentAnalysis, auditDate, targetDate, selectedPicks, cfg, customTexts);
+      const seoTitle = `Los 5 Fijos ${targetDate.shortLabel} | Análisis de Cinta y Dato Caliente`;
+      const seoDesc = `Consulta los 5 fijos del ${targetDate.dayName} ${targetDate.day} de ${targetDate.monthName}, análisis de cinta, detección de bloqueos y dato caliente técnico. Solo para mayores de 18 años.`;
+
+      document.getElementById("generatedHtmlOutput").value = htmlOut;
+      document.getElementById("charCountLabel").textContent = `${htmlOut.length.toLocaleString()} caracteres ▼`;
+
+      document.getElementById("seoTitleOut").textContent = seoTitle;
+      document.getElementById("seoSlugOut").textContent = "blog-post_25";
+      document.getElementById("seoUrlOut").textContent = cfg.bloggerUrl;
+      document.getElementById("seoDescOut").textContent = seoDesc;
+      document.getElementById("metaDescLen").textContent = `${seoDesc.length}/160`;
+
+      renderAllCanvases();
+    }
+
+    function loadSampleData() {
+      document.getElementById("auditDate").value = "2026-11-28";
+      document.getElementById("targetDate").value = "2026-11-29";
+      document.getElementById("lottoInput").value = [
+        "22 Camello 08:00 AM",
+        "26 Vaca 09:00 AM",
+        "1 Carnero 10:00 AM",
+        "18 Burro 11:00 AM",
+        "13 Mono 12:00 PM",
+        "33 Pescado 01:00 PM",
+        "12 Caballo 02:00 PM",
+        "29 Elefante 03:00 PM",
+        "15 Zorro 04:00 PM",
+        "7 Perico 05:00 PM",
+        "6 Rana 06:00 PM",
+        "2 Toro 07:00 PM"
+      ].join("\n");
+
+      document.getElementById("granjitaInput").value = [
+        "22 Camello 08:00 AM",
+        "27 Perro 09:00 AM",
+        "5 Leon 10:00 AM",
+        "20 Cochino 11:00 AM",
+        "18 Burro 12:00 PM",
+        "26 Vaca 01:00 PM",
+        "3 Ciempies 02:00 PM",
+        "19 Chivo 03:00 PM",
+        "34 Venado 04:00 PM",
+        "29 Elefante 05:00 PM",
+        "33 Pescado 06:00 PM",
+        "2 Toro 07:00 PM"
+      ].join("\n");
+
+      runAuditAndRender(true);
+      showToast("Ejemplo del 28/11/2026 cargado y auditado");
+    }
+
+    window.onload = function () {
+      populatePickSelects();
+      const cfg = loadConfig();
+      applyConfigToInputs(cfg);
+
+      document.getElementById("localBannerFile").addEventListener("change", function (e) {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (ev) {
+          const img = new Image();
+          img.onload = function () {
+            uploadedBannerImage = img;
+            renderAllCanvases();
+            showToast("✅ Miniatura local cargada en la Sección 1");
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+
+      document.getElementById("btnClearLocalBanner").addEventListener("click", () => {
+        uploadedBannerImage = null;
+        document.getElementById("localBannerFile").value = "";
+        renderAllCanvases();
+        showToast("Miniatura local removida");
+      });
+
+      document.getElementById("btnPngSec1").addEventListener("click", () => {
+        const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+        downloadCanvasPng("canvasSec1", `1-los-5-fijos-${targetDate.ddmmaaaa}.png`);
+      });
+
+      document.getElementById("btnPngSec2").addEventListener("click", () => {
+        const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+        downloadCanvasPng("canvasSec2", `2-analisis-cinta-${targetDate.ddmmaaaa}.png`);
+      });
+
+      document.getElementById("btnPngSec3").addEventListener("click", () => {
+        const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+        downloadCanvasPng("canvasSec3", `3-dato-caliente-${targetDate.ddmmaaaa}.png`);
+      });
+
+      document.getElementById("btnDownloadAllPng").addEventListener("click", () => {
+        const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+        downloadCanvasPng("canvasSec1", `1-los-5-fijos-${targetDate.ddmmaaaa}.png`);
+        setTimeout(() => downloadCanvasPng("canvasSec2", `2-analisis-cinta-${targetDate.ddmmaaaa}.png`), 250);
+        setTimeout(() => downloadCanvasPng("canvasSec3", `3-dato-caliente-${targetDate.ddmmaaaa}.png`), 500);
+      });
+
+      document.getElementById("btnHtmlSec1").addEventListener("click", () => {
+        const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+        const html = buildSection1Html(targetDate, getSelectedPicks(), readConfigFromInputs(), readCustomKeyTexts());
+        copyTextFallback(html, "✅ HTML de Sección 1 (Los 5 Fijos) copiado.");
+      });
+
+      document.getElementById("btnHtmlSec2").addEventListener("click", () => {
+        const targetDate = parseDateInput(document.getElementById("targetDate").value) || parseDateInput("2026-11-29");
+        const html = buildSection2Html(targetDate, readCustomKeyTexts());
+        copyTextFallback(html, "✅ HTML de Sección 2 (Análisis de Cinta) copiado.");
+      });
+
+      document.getElementById("btnHtmlSec3").addEventListener("click", () => {
+        const html = buildSection3Html(readCustomKeyTexts());
+        copyTextFallback(html, "✅ HTML de Sección 3 (El Dato Caliente) copiado.");
+      });
+
+      document.getElementById("btnGenerate").addEventListener("click", () => {
+        runAuditAndRender(true);
+        showToast("Auditoría estadística y 3 secciones actualizadas");
+      });
+
+      document.getElementById("btnRecalcPicks").addEventListener("click", () => {
+        runAuditAndRender(true);
+        showToast("Los 5 Fijos y textos clave fueron recalculados desde la matriz");
+      });
+
+      document.getElementById("btnSyncKeyTexts").addEventListener("click", () => {
+        syncKeyTextsFromMatrix(true);
+        renderOutputOnly();
+        showToast("Textos de las 3 secciones clave auto-redactados");
+      });
+
+      ["editBoxHeader", "editTapeHeading", "editTapeP1", "editTapeP2", "editHotTip"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderOutputOnly);
+      });
+
+      document.getElementById("btnLoadSample").addEventListener("click", loadSampleData);
+
+      document.getElementById("btnClearAll").addEventListener("click", () => {
+        document.getElementById("lottoInput").value = "";
+        document.getElementById("granjitaInput").value = "";
+        runAuditAndRender(true);
+        showToast("Campos limpiados");
+      });
+
+      document.getElementById("auditDate").addEventListener("change", () => runAuditAndRender(false));
+      document.getElementById("targetDate").addEventListener("change", () => runAuditAndRender(true));
+      document.getElementById("cfgHeaderImg").addEventListener("change", () => {
+        const updated = readConfigFromInputs();
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(updated)); } catch (e) {}
+        loadRemoteBannerForCanvas(updated.headerImg);
+        renderOutputOnly();
+      });
+      document.getElementById("cfgBloggerUrl").addEventListener("input", () => {
+        const updated = readConfigFromInputs();
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(updated)); } catch (e) {}
+        renderOutputOnly();
+      });
+
+      ["pick1", "pick2", "pick3", "pick4", "pick5"].forEach(id => {
+        document.getElementById(id).addEventListener("change", renderOutputOnly);
+      });
+
+      document.getElementById("btnCopyHtml").addEventListener("click", () => {
+        const htmlCode = document.getElementById("generatedHtmlOutput").value;
+        copyTextFallback(htmlCode, "✅ Código HTML de las 3 secciones copiado para Blogger.");
+      });
+
+      document.getElementById("btnCopySeo").addEventListener("click", () => {
+        const title = document.getElementById("seoTitleOut").textContent;
+        const slug = document.getElementById("seoSlugOut").textContent;
+        const url = document.getElementById("seoUrlOut").textContent;
+        const desc = document.getElementById("seoDescOut").textContent;
+        const seoBundle = `Título: ${title}\nSlug: ${slug}\nURL: ${url}\nMeta-Descripción: ${desc}`;
+        copyTextFallback(seoBundle, "✅ Metadatos SEO copiados al portapapeles.");
+      });
+
+      loadSampleData();
+    };
+  </script>
+</body>
+</html>
